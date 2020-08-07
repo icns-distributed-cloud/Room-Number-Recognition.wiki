@@ -1,1 +1,1 @@
-Written by **[Myung-Hyun Kim](freckie@frec.kr) <freckie@frec.kr>**.
+Written by **[Myung-Hyun Kim](freckie@frec.kr) (freckie@frec.kr)**.
